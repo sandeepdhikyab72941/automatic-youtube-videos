@@ -1,10 +1,8 @@
-
 import os
 import json
 import subprocess
 import sys
 
-# Required packages
 subprocess.check_call([
     sys.executable, "-m", "pip", "install",
     "google-api-python-client",
@@ -16,9 +14,8 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-print("YouTube upload system started...")
+print("YouTube upload system started!")
 
-# GitHub Secrets
 client_data = json.loads(os.environ["YOUTUBE_CLIENT_SECRET_JSON"])
 refresh_token = os.environ["YOUTUBE_REFRESH_TOKEN"]
 
@@ -39,8 +36,7 @@ video_file = "video.mp4"
 
 if not os.path.exists(video_file):
     print("video.mp4 nahi mila.")
-    print("Upload system ready hai; next step video generation hai.")
-    sys.exit(0)
+    sys.exit(1)
 
 request = youtube.videos().insert(
     part="snippet,status",
