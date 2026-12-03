@@ -3,7 +3,7 @@ name: Daily YouTube Automation
 on:
   workflow_dispatch:
   schedule:
-    - cron: "30 12 * * *"
+    - cron: "0 12 * * *"
 
 jobs:
   run:
