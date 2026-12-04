@@ -19,7 +19,7 @@ print("YouTube upload system started!")
 client_data = json.loads(os.environ["YOUTUBE_CLIENT_SECRET_JSON"])
 refresh_token = os.environ["YOUTUBE_REFRESH_TOKEN"]
 
-client = client_data["installed"]
+client = client_data["web"]
 
 credentials = Credentials(
     token=None,
