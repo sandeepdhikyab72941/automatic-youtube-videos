@@ -71,8 +71,8 @@ print("आज की वीडियो तैयार हो रही है:
 
 audio_file = "voice.mp3"
 video_file = "video.mp4"
-font_file  = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
+font_file = "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf"
 tts = gTTS(text=script, lang="hi", slow=False)
 tts.save(audio_file)
 
